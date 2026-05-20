@@ -4,70 +4,70 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="x9g5tpWrbUewhW99ajgG-2" value="输入路径和查找模式" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14" vertex="1" parent="1">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-2" value="输入路径和查找模式" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f2f2f2;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="100" y="90" width="180" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-3" value="选择起始目录&#xa;绝对路径: 根目录&#xa;相对路径: 当前目录" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14" vertex="1" parent="1">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-3" value="选择起始目录&#xa;绝对路径: 根目录&#xa;相对路径: 当前目录" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="340" y="80" width="220" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-4" value="按/分解路径分量" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14" vertex="1" parent="1">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-4" value="按/分解路径分量" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f8f8;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="620" y="90" width="180" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-5" value="当前inode是否为目录&#xa;且具备执行权限" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14" vertex="1" parent="1">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-5" value="当前inode是否为目录&#xa;且具备执行权限" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="860" y="75" width="190" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-6" value="在目录项中查找当前分量" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14" vertex="1" parent="1">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-6" value="在目录项中查找当前分量" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eaeaea;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="737" y="200" width="180" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-7" value="找到目录项?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14" vertex="1" parent="1">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-7" value="找到目录项?" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="732" y="310" width="190" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-8" value="根据目录项获取下一级inode" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14" vertex="1" parent="1">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-8" value="根据目录项获取下一级inode" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f2f2f2;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="620" y="465" width="180" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-9" value="是否还有剩余路径分量" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14" vertex="1" parent="1">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-9" value="是否还有剩余路径分量" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8f8f8;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="330" y="450" width="190" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-10" value="返回目标inode" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14" vertex="1" parent="1">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-10" value="返回目标inode" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="335" y="585" width="180" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-11" value="创建模式下记录父目录和空闲目录项位置" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14" vertex="1" parent="1">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-11" value="创建模式下记录父目录和空闲目录项位置" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#444444;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="845" y="570" width="220" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-12" value="返回ENOTDIR或EACCES" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14" vertex="1" parent="1">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-12" value="返回ENOTDIR或EACCES" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#444444;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="1010" y="200" width="180" height="60" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-13" value="返回ENOENT&#xa;或转入创建/删除分支" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14" vertex="1" parent="1">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-13" value="返回ENOENT&#xa;或转入创建/删除分支" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#444444;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="865" y="460" width="180" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-14" style="endArrow=block;html=1;strokeColor=#666666;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-2" target="x9g5tpWrbUewhW99ajgG-3">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-14" style="endArrow=block;html=1;strokeColor=#555555;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-2" target="x9g5tpWrbUewhW99ajgG-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-15" style="endArrow=block;html=1;strokeColor=#666666;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-3" target="x9g5tpWrbUewhW99ajgG-4">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-15" style="endArrow=block;html=1;strokeColor=#555555;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-3" target="x9g5tpWrbUewhW99ajgG-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-16" style="endArrow=block;html=1;strokeColor=#666666;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-4" target="x9g5tpWrbUewhW99ajgG-5">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-16" style="endArrow=block;html=1;strokeColor=#555555;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-4" target="x9g5tpWrbUewhW99ajgG-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-17" value="是" style="endArrow=block;html=1;strokeColor=#666666;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-5" target="x9g5tpWrbUewhW99ajgG-6">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-17" value="是" style="endArrow=block;html=1;strokeColor=#555555;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-5" target="x9g5tpWrbUewhW99ajgG-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-18" value="否" style="endArrow=block;html=1;strokeColor=#666666;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-5" target="x9g5tpWrbUewhW99ajgG-12">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-18" value="否" style="endArrow=block;html=1;strokeColor=#555555;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-5" target="x9g5tpWrbUewhW99ajgG-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-19" style="endArrow=block;html=1;strokeColor=#666666;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-6" target="x9g5tpWrbUewhW99ajgG-7">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-19" style="endArrow=block;html=1;strokeColor=#555555;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-6" target="x9g5tpWrbUewhW99ajgG-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-20" value="是" style="endArrow=block;html=1;strokeColor=#666666;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-7" target="x9g5tpWrbUewhW99ajgG-8">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-20" value="是" style="endArrow=block;html=1;strokeColor=#555555;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-7" target="x9g5tpWrbUewhW99ajgG-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-21" value="否" style="endArrow=block;html=1;strokeColor=#666666;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-7" target="x9g5tpWrbUewhW99ajgG-13">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-21" value="否" style="endArrow=block;html=1;strokeColor=#555555;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-7" target="x9g5tpWrbUewhW99ajgG-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-22" style="endArrow=block;html=1;strokeColor=#666666;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-8" target="x9g5tpWrbUewhW99ajgG-9">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-22" style="endArrow=block;html=1;strokeColor=#555555;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-8" target="x9g5tpWrbUewhW99ajgG-9">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-23" value="有" style="endArrow=block;html=1;strokeColor=#666666;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-9" target="x9g5tpWrbUewhW99ajgG-6">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-23" value="有" style="endArrow=block;html=1;strokeColor=#555555;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-9" target="x9g5tpWrbUewhW99ajgG-6">
           <mxGeometry x="0.014" y="9" relative="1" as="geometry">
             <Array as="points">
               <mxPoint x="425" y="230" />
@@ -75,10 +75,10 @@
             <mxPoint y="1" as="offset" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-24" value="无" style="endArrow=block;html=1;strokeColor=#666666;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-9" target="x9g5tpWrbUewhW99ajgG-10">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-24" value="无" style="endArrow=block;html=1;strokeColor=#555555;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-9" target="x9g5tpWrbUewhW99ajgG-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="x9g5tpWrbUewhW99ajgG-25" value="创建模式" style="endArrow=block;html=1;dashed=1;strokeColor=#666666;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-13" target="x9g5tpWrbUewhW99ajgG-11">
+        <mxCell id="x9g5tpWrbUewhW99ajgG-25" value="创建模式" style="endArrow=block;html=1;dashed=1;strokeColor=#555555;" edge="1" parent="1" source="x9g5tpWrbUewhW99ajgG-13" target="x9g5tpWrbUewhW99ajgG-11">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>

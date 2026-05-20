@@ -4,76 +4,76 @@
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
-        <mxCell id="zNvo-IU89cEXA6lglZKy-2" value="文件系统 / FileManager&#xa;发起块读写请求" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14" vertex="1" parent="1">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-2" value="文件系统 / FileManager&#xa;发起块读写请求" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f2f2f2;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="570" y="-100" width="180" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-3" value="BufferManager&#xa;GetBlk / Bread / Bwrite" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14" vertex="1" parent="1">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-3" value="BufferManager&#xa;GetBlk / Bread / Bwrite" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="565" width="190" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-4" value="目标块是否已在缓冲区中？" style="rhombus;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14" vertex="1" parent="1">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-4" value="目标块是否已在缓冲区中？" style="rhombus;whiteSpace=wrap;html=1;fillColor=#f8f8f8;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="570" y="95" width="180" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-5" value="命中缓冲区&#xa;直接返回 Buf" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14" vertex="1" parent="1">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-5" value="命中缓冲区&#xa;直接返回 Buf" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eaeaea;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="760" y="250" width="160" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-6" value="未命中&#xa;从空闲队列分配 Buf&#xa;必要时回写延迟写块" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14" vertex="1" parent="1">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-6" value="未命中&#xa;从空闲队列分配 Buf&#xa;必要时回写延迟写块" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#444444;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="410" y="190" width="180" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-7" value="DeviceManager&#xa;按主设备号选择 BlockDevice" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ffe6cc;strokeColor=#d79b00;fontSize=14" vertex="1" parent="1">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-7" value="DeviceManager&#xa;按主设备号选择 BlockDevice" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f0f0f0;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="405" y="310" width="190" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-8" value="ATABlockDevice::Strategy&#xa;将 Buf 挂入设备请求队列" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontSize=14" vertex="1" parent="1">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-8" value="ATABlockDevice::Strategy&#xa;将 Buf 挂入设备请求队列" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f2f2f2;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="395" y="410" width="210" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-9" value="ATADriver::DevStart&#xa;设置 ATA 寄存器 / DMA&#xa;向磁盘发起 I/O" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#d5e8d4;strokeColor=#82b366;fontSize=14" vertex="1" parent="1">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-9" value="ATADriver::DevStart&#xa;设置 ATA 寄存器 / DMA&#xa;向磁盘发起 I/O" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eeeeee;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="405" y="500" width="190" height="90" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-10" value="磁盘设备" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#f5f5f5;strokeColor=#666666;fontSize=14" vertex="1" parent="1">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-10" value="磁盘设备" style="shape=cylinder;whiteSpace=wrap;html=1;boundedLbl=1;fillColor=#f5f5f5;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="425" y="610" width="150" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-11" value="磁盘中断&#xa;ATADriver::ATAHandler" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;fontSize=14" vertex="1" parent="1">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-11" value="磁盘中断&#xa;ATADriver::ATAHandler" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8f8f8;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="410" y="710" width="180" height="70" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-12" value="BufferManager::IODone&#xa;设置 B_DONE&#xa;唤醒等待进程 / 异步释放" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e1d5e7;strokeColor=#9673a6;fontSize=14" vertex="1" parent="1">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-12" value="BufferManager::IODone&#xa;设置 B_DONE&#xa;唤醒等待进程 / 异步释放" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#eaeaea;strokeColor=#555555;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="405" y="810" width="190" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-13" value="上层继续处理&#xa;读请求获得数据&#xa;写请求结束或延迟写回" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#f8cecc;strokeColor=#b85450;fontSize=14" vertex="1" parent="1">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-13" value="上层继续处理&#xa;读请求获得数据&#xa;写请求结束或延迟写回" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#e6e6e6;strokeColor=#444444;fontSize=14" vertex="1" parent="1">
           <mxGeometry x="750" y="810" width="180" height="80" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-14" style="endArrow=block;html=1;rounded=0;strokeColor=#666666;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-2" target="zNvo-IU89cEXA6lglZKy-3">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-14" style="endArrow=block;html=1;rounded=0;strokeColor=#555555;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-2" target="zNvo-IU89cEXA6lglZKy-3">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-15" style="endArrow=block;html=1;rounded=0;strokeColor=#666666;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-3" target="zNvo-IU89cEXA6lglZKy-4">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-15" style="endArrow=block;html=1;rounded=0;strokeColor=#555555;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-3" target="zNvo-IU89cEXA6lglZKy-4">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-16" value="是" style="endArrow=block;html=1;rounded=0;strokeColor=#666666;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-4" target="zNvo-IU89cEXA6lglZKy-5">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-16" value="是" style="endArrow=block;html=1;rounded=0;strokeColor=#555555;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-4" target="zNvo-IU89cEXA6lglZKy-5">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-17" value="否" style="endArrow=block;html=1;rounded=0;strokeColor=#666666;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-4" target="zNvo-IU89cEXA6lglZKy-6">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-17" value="否" style="endArrow=block;html=1;rounded=0;strokeColor=#555555;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-4" target="zNvo-IU89cEXA6lglZKy-6">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-18" style="endArrow=block;html=1;rounded=0;strokeColor=#666666;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-6" target="zNvo-IU89cEXA6lglZKy-7">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-18" style="endArrow=block;html=1;rounded=0;strokeColor=#555555;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-6" target="zNvo-IU89cEXA6lglZKy-7">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-19" style="endArrow=block;html=1;rounded=0;strokeColor=#666666;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-7" target="zNvo-IU89cEXA6lglZKy-8">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-19" style="endArrow=block;html=1;rounded=0;strokeColor=#555555;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-7" target="zNvo-IU89cEXA6lglZKy-8">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-20" style="endArrow=block;html=1;rounded=0;strokeColor=#666666;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-8" target="zNvo-IU89cEXA6lglZKy-9">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-20" style="endArrow=block;html=1;rounded=0;strokeColor=#555555;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-8" target="zNvo-IU89cEXA6lglZKy-9">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-21" style="endArrow=block;html=1;rounded=0;strokeColor=#666666;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-9" target="zNvo-IU89cEXA6lglZKy-10">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-21" style="endArrow=block;html=1;rounded=0;strokeColor=#555555;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-9" target="zNvo-IU89cEXA6lglZKy-10">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-22" style="endArrow=block;html=1;rounded=0;strokeColor=#666666;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-10" target="zNvo-IU89cEXA6lglZKy-11">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-22" style="endArrow=block;html=1;rounded=0;strokeColor=#555555;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-10" target="zNvo-IU89cEXA6lglZKy-11">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-23" style="endArrow=block;html=1;rounded=0;strokeColor=#666666;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-11" target="zNvo-IU89cEXA6lglZKy-12">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-23" style="endArrow=block;html=1;rounded=0;strokeColor=#555555;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-11" target="zNvo-IU89cEXA6lglZKy-12">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-24" style="endArrow=block;html=1;rounded=0;strokeColor=#666666;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-12" target="zNvo-IU89cEXA6lglZKy-13">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-24" style="endArrow=block;html=1;rounded=0;strokeColor=#555555;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-12" target="zNvo-IU89cEXA6lglZKy-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="zNvo-IU89cEXA6lglZKy-25" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#666666;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-5" target="zNvo-IU89cEXA6lglZKy-13">
+        <mxCell id="zNvo-IU89cEXA6lglZKy-25" style="endArrow=block;html=1;rounded=0;dashed=1;strokeColor=#555555;" edge="1" parent="1" source="zNvo-IU89cEXA6lglZKy-5" target="zNvo-IU89cEXA6lglZKy-13">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
       </root>
