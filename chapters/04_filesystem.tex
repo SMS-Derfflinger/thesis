@@ -14,7 +14,7 @@ Rust 版本文件系统主要由 src/fs.rs 及其下的 file\_system.rs、inode.
 
 模块关系可从一次 open 调用看出。FileManager 先完成路径解析和权限检查，再向 OpenFileTable 申请系统级 File 对象，并把它填入当前进程的 OpenFiles；若需要装载 inode，则通过 InodeTable 查找或分配内存 inode；真正读写磁盘块时，再进入 FileSystem 和缓冲区缓存。由此，系统调用层、文件对象层、inode 层和块设备层没有混在同一个函数中。
 
-\begin{table}[htbp]
+\begin{table}[H]
   \centering
   \caption{文件系统子模块功能说明表}\label{tab:fs-modules}
   \begin{tabular}{p{0.30\textwidth}p{0.60\textwidth}}
@@ -47,7 +47,7 @@ inode 生命周期改动较大。InodeSlot 表示表中的一个槽位，InodeRe
 
 OpenFileTable 只关心系统范围内哪些 File 可用，OpenFiles 只关心当前进程的文件描述符到 FileRef 的映射。文件打开时，两张表分别分配槽位；文件关闭时，进程表先去掉描述符，再由 FileRef 的释放逻辑处理系统级对象。这一层次与原系统一致。异常返回时，只要临时对象离开作用域，已经取得的引用就会按同一规则回收。
 
-\begin{table}[htbp]
+\begin{table}[H]
   \centering
   \caption{核心数据结构功能对照表}\label{tab:fs-structures}
   \begin{tabular}{p{0.28\textwidth}p{0.62\textwidth}}
@@ -76,9 +76,9 @@ OpenFileTable 只关心系统范围内哪些 File 可用，OpenFiles 只关心�
 
 DirectoryEntry 仍由固定长度文件名和 inode 号组成，这保证了磁盘目录格式与原系统兼容。路径解析由 FileManager::find 及其下层搜索逻辑完成。绝对路径从根 inode 开始，相对路径从当前工作目录开始；每解析一个路径分量，就在当前目录文件中顺序查找对应目录项；查找模式决定最后一级是返回已有 inode、保留空目录项用于创建，还是定位待删除项。
 
-\begin{figure}[htbp]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=0.72\textwidth]{figures/4/1路径解析.png}
+  \includegraphics[width=1\textwidth]{figures/4/1路径解析.png}
   \caption{路径解析流程图}
 \end{figure}
 
@@ -90,9 +90,9 @@ DirectoryEntry 仍由固定长度文件名和 inode 号组成，这保证了磁�
 
 块映射逻辑集中在 Inode::get\_blk 及相关辅助函数中。小文件直接使用 inode 地址表中的块号；文件增大后进入一次间接块；继续扩大时再进入二次间接块。若目标块尚未分配，函数会通过 FileSystem 的空闲块分配接口申请新块，并更新 inode 地址表或间接块内容。这个过程仍是 Unix V6 风格的块索引，只是 Rust 版本把直接块、一次间接块和二次间接块的处理路径拆得更清楚。
 
-\begin{figure}[htbp]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=0.68\textwidth]{figures/4/2块映射.png}
+  \includegraphics[width=1\textwidth]{figures/4/2块映射.png}
   \caption{块映射机制示意图}
 \end{figure}
 
@@ -126,7 +126,7 @@ main 分支采用双向链表、状态标志和显式睡眠唤醒维护缓冲区
 
 Rust 版本继续区分块设备和字符设备，但本章只关注块设备对文件系统的支撑。具体改动包括重新用 Buf、Buffer 和 BufferSlot 描述缓冲区元数据和数据区，通过 BufferManager 与 BlockDevice 接口串联设备请求队列和中断完成路径，并用 trait 约束具体驱动需要实现的 open、close、strategy 和 start 等接口。
 
-\begin{table}[htbp]
+\begin{table}[H]
   \centering
   \caption{缓冲区与设备管理子模块功能说明表}\label{tab:buffer-device-modules}
   \begin{tabular}{p{0.30\textwidth}p{0.60\textwidth}}
@@ -147,9 +147,9 @@ Rust 版本把缓冲区拆成几类对象。Buf 保存设备号、物理块号�
 
 Buf 负责“这块缓存现在属于哪个设备块、处于什么状态、挂在哪个队列上”，BufferData 负责“512 字节内容是什么”。上层通过 Buffer 访问数据，而不是直接拿到任意内存地址。该设计没有改变固定大小缓冲区池的前提，但减少了元数据和数据区被混用的机会。
 
-\begin{figure}[htbp]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=0.72\textwidth]{figures/5/1数据结构.png}
+  \includegraphics[width=1\textwidth]{figures/5/1数据结构.png}
   \caption{缓冲区数据结构与队列关系图}
 \end{figure}
 
@@ -183,7 +183,7 @@ refactor/x86 分支的块设备仍基于 ATA 控制器和 DMA。ATADriver 设置
 
 这条路径把职责分成三层。缓冲区缓存层管理块对象和等待关系，块设备层管理请求队列，驱动层处理寄存器和 DMA。后续替换底层驱动时，最理想的情况是只替换第三层和少量设备注册逻辑。
 
-\begin{figure}[htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[height=0.62\textheight,keepaspectratio]{figures/5/2块设备.png}
   \caption{块设备请求处理流程图}

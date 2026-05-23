@@ -14,7 +14,7 @@ Rust 重构遵循两个约束。其一，保留页式管理、内核与用户空
 
 Rust 版本将内存管理拆分为若干子模块。page.rs 定义物理页对象 PhysPage、页集合 Pages 和页链表；page\_manager.rs 基于 Buddy 算法组织页分配器，并分别维护内核页和用户页两个实例；allocator.rs 接入全局分配器，在内核动态分配层面组合 Slab 与 Buddy；zone.rs 描述物理内存范围和页元数据数组；swapper\_manager.rs 负责交换区空间组织。各模块的职责如\cref{tab:mm-modules} 所示。
 
-\begin{table}[htbp]
+\begin{table}[H]
   \centering
   \caption{内存管理子模块功能说明表}\label{tab:mm-modules}
   \begin{tabular}{p{0.28\textwidth}p{0.62\textwidth}}
@@ -55,15 +55,15 @@ Buddy 重构中需要处理的难点不在算法公式，而在页块状态的�
 
 内核页池和用户页池分开管理后，还需要避免页资源跨池归还。对教学系统来说，内核页池与用户页池的边界不仅是地址范围划分，也对应不同的使用场景：内核页可能承载页表、内核栈和 Slab 页，用户页则参与进程映像和换入换出。Rust 版本在类型和管理器实例上同时保留这种区别，释放路径必须回到相应分配器。这一设计没有改变原系统“内核资源不从用户页池取、用户映像不占用内核页池”的基本策略，但使该策略在接口层更不容易被绕过。
 
-\begin{figure}[htbp]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=0.72\textwidth]{figures/3/buddy.png}
+  \includegraphics[width=1\textwidth]{figures/3/buddy.png}
   \caption{Buddy 分配算法的组织方式}
 \end{figure}
 
-\begin{figure}[htbp]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=0.68\textwidth]{figures/3/1buddy.png}
+  \includegraphics[width=1\textwidth]{figures/3/1buddy.png}
   \caption{Buddy 分配算法的分配流程}
 \end{figure}
 
@@ -91,9 +91,9 @@ Slab 分配路径还需要处理对齐和对象大小分类。内核对象虽然
 
 Buddy 与 Slab 在新系统中并不是相互独立的两套机制，而是上下层协同工作的整体。Buddy 负责管理物理页这一粗粒度资源，是整个内存分配体系的基础；Slab 则建立在 Buddy 提供的页之上，面向小对象实现细粒度分配。对于较大的内存请求，系统直接从 Buddy 获取页块；对于较小的内存请求，则从 Slab 页中分配对象槽位。释放时也按照相同层次返回对应资源。
 
-\begin{figure}[htbp]
+\begin{figure}[H]
   \centering
-  \includegraphics[width=0.72\textwidth]{figures/3/2buddyslab.png}
+  \includegraphics[width=1\textwidth]{figures/3/2buddyslab.png}
   \caption{Buddy 和 Slab 的协同分配}
 \end{figure}
 

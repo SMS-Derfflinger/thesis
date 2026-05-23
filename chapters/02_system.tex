@@ -8,7 +8,7 @@ Unix V6++ 是同济大学面向操作系统课程开发的教学内核，其设�
 
 原系统内存管理模块主要位于 \texttt{src/mm/} 目录，核心类包括 PageManager、KernelPageManager、UserPageManager、KernelAllocator 和 SwapperManager。系统以 4KB 页为基本单位，分别维护内核页池和用户页池。根据 PageManager.h 中的定义，两个页池具有固定的起始地址和大小，内存申请和释放均围绕页框区间展开。
 
-\begin{figure}[htbp]
+\begin{figure}[H]
   \centering
   \includegraphics[width=0.74\textwidth]{figures/2/1内存布局.png}
   \caption{原系统内存布局示意图}
@@ -22,7 +22,7 @@ FileSystem 维护超级块中的空闲数据块表和空闲 inode 表，并通�
 
 \begin{figure}[H]
   \centering
-  \includegraphics[width=0.72\textwidth]{figures/2/2文件系统.png}
+  \includegraphics[width=1\textwidth]{figures/2/2文件系统.png}
   \caption{文件系统核心数据结构关系图}
 \end{figure}
 
@@ -32,7 +32,7 @@ FileSystem 维护超级块中的空闲数据块表和空闲 inode 表，并通�
 
 \begin{figure}[H]
   \centering
-  \includegraphics[height=0.4\textheight,keepaspectratio]{figures/2/3设备.png}
+  \includegraphics[width=0.7\textwidth]{figures/2/3设备.png}
   \caption{缓冲区缓存与块设备访问流程图}
 \end{figure}
 
@@ -58,7 +58,7 @@ Rust 的所有权、借用、智能指针和生命周期机制用于替代部分
 
 在体系结构层面，本课题将系统从 IA32 平台迁移到 RISC-V 64 位平台，适配 Sv39 分页、trap 机制、UART 串口和 VirtIO 块设备。迁移目标不是完全重写上层文件系统和进程逻辑，而是重建平台相关支撑，使原有教学结构能够在新的体系结构上运行。
 
-\begin{table}[htbp]
+\begin{table}[H]
   \centering
   \caption{三个分支的差异与本文关注点}\label{tab:branch-focus}
   \begin{tabular}{p{0.16\textwidth}p{0.22\textwidth}p{0.24\textwidth}p{0.26\textwidth}}
